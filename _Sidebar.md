@@ -1,2 +1,2 @@
 * [[Home|https://github.com/mywish07/mloop/wiki]]
-* Get Started
+* [[Get Started|https://github.com/mywish07/mloop/wiki/Get-Started]]
